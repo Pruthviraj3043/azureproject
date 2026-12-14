@@ -1,0 +1,16 @@
+{
+	"name": "pruthviazureproject",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "4a1dde56-2cee-4491-a1de-6caa6d8b0fec",
+		"tenantId": "c380f150-903c-4e37-89f2-f82b22450818"
+	}
+}
