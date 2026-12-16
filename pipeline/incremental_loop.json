@@ -350,7 +350,7 @@
 					{
 						"schema": "dbo",
 						"table": "FactStream",
-						"cdc_col": "stream_timestamp",
+						"cdc_col": "Updated_at",
 						"from_date": ""
 					}
 				]
